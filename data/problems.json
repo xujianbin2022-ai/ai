@@ -1,0 +1,20 @@
+[
+  {
+    "id": "d557287f",
+    "created_at": "2026-05-23 18:30:40",
+    "updated_at": "2026-05-23 18:30:40",
+    "problem_text": "5. 如图，在平行四边形ABCD中，AB=4，BC=6，∠B=60°，点E，N，F，M分别在边AB，BC，CD，DA上，且EF，MN将平行四边形ABCD分成面积相等的四部分。若BE=1，则MN的长为（　　）\nA. \\(\\frac{7}{2}\\)  \nB. \\(\\sqrt{13}\\)  \nC. \\(\\frac{\\sqrt{57}}{2}\\)  \nD. 4",
+    "raw_text": "5. 如图，在平行四边形ABCD中，AB=4，BC=6，∠B=60°，点E，N，F，M分别在边AB，BC，CD，DA上，且EF，MN将平行四边形ABCD分成面积相等的四部分。若BE=1，则MN的长为（　　）\nA. \\(\\frac{7}{2}\\)  \nB. \\(\\sqrt{13}\\)  \nC. \\(\\frac{\\sqrt{57}}{2}\\)  \nD. 4",
+    "answer": "",
+    "solution": "",
+    "type": "选择题",
+    "difficulty": 4,
+    "difficulty_label": "中档题",
+    "knowledge_points": [
+      "图形与几何-平面图形-四边形"
+    ],
+    "image_path": "uploads\\problem_20260523_182931.png",
+    "source": "",
+    "notes": ""
+  }
+]

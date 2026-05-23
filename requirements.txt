@@ -1,0 +1,9 @@
+# 数学题库工具 - 依赖包
+# 安装命令: pip install -r requirements.txt
+#
+# 注意:
+#   AI识别需要安装 Ollama + qwen2-vl 视觉模型，详见 main.py 说明
+#   https://ollama.com/download
+
+gradio>=4.0.0
+Pillow>=9.0.0
